@@ -1,0 +1,94 @@
+{
+  "renderer": "Blender Cycles 4.3.2 + Intel Open Image Denoise 2.5.1 (CPU, RT HDR, albedo/normal guides) + Blender AgX Medium High Contrast",
+  "colorSpace": "linear Rec.709 for material factors; final PNG sRGB",
+  "sourceGeometry": "Ferrari 458 Italia by vicent091036, CC BY 4.0",
+  "frameCount": 24,
+  "degreesPerFrame": 15,
+  "width": 1200,
+  "height": 690,
+  "camera": {
+    "type": "orthographic",
+    "width": 5.55,
+    "radius": 9,
+    "targetHeight": 0.65,
+    "elevationDegrees": 10,
+    "initialAzimuthDegrees": 220,
+    "modelRotateZDegrees": 90
+  },
+  "body": {
+    "metallicFactor": 0.62,
+    "roughnessFactor": 0.25,
+    "clearcoatFactor": 0.28,
+    "clearcoatRoughnessFactor": 0.11
+  },
+  "colors": {
+    "rosso": [
+      0.37,
+      0.0017,
+      0.004,
+      1
+    ],
+    "aurum": [
+      0.72,
+      0.34,
+      0.008,
+      1
+    ],
+    "vanta": [
+      0.012,
+      0.1,
+      0.35,
+      1
+    ],
+    "verde": [
+      0.009,
+      0.22,
+      0.06,
+      1
+    ]
+  },
+  "glass": {
+    "baseColorFactor": [
+      0.06,
+      0.09,
+      0.12,
+      1
+    ],
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.1,
+    "clearcoatFactor": 0.2,
+    "transmissionFactor": 0.5
+  },
+  "rubber": {
+    "baseColorFactor": [
+      0.01,
+      0.012,
+      0.014,
+      1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.68
+  },
+  "rim": {
+    "baseColorFactor": [
+      0.42,
+      0.45,
+      0.5,
+      1
+    ],
+    "metallicFactor": 0.94,
+    "roughnessFactor": 0.2
+  },
+  "rotor": {
+    "baseColorFactor": [
+      0.2,
+      0.22,
+      0.25,
+      1
+    ],
+    "metallicFactor": 0.86,
+    "roughnessFactor": 0.36
+  },
+  "shadow": "physical Cycles shadow catcher, source alpha preserved through denoising",
+  "samples": 16
+}

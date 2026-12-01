@@ -1,0 +1,3 @@
+Previous version only: this report refers to the older assets, before the realistic-car revision.
+
+PASS HTML preview: initial state, rotation wrap, keyboard rotation, search, empty/reset, category, selection, favorite add/remove, narrow viewport; no page errors.

@@ -1,0 +1,470 @@
+{
+  "asset": "Ferrari 458 Italia",
+  "author": "vicent091036",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_model_page": "https://sketchfab.com/models/57bf6cc56931426e87494f554df1dab6",
+  "upstream_url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/ferrari.glb",
+  "official_attribution_url": "https://github.com/mrdoob/three.js/blob/dev/examples/webgl_materials_car.html",
+  "license_record_url": "https://github.com/mrdoob/three.js/issues/23089",
+  "license_evidence": "Official repository issue identifies ferrari.glb as CC-BY 4.0. Original Sketchfab page currently unavailable.",
+  "modifications": "Geometry decompressed losslessly for Blender import; no mesh simplification. Subsequent VELOCE studio rendering changes materials, color variants, lighting, and viewpoints.",
+  "asset_commit": "6eec560494b0492cb72b6120ea2405bf4e4fe9c7",
+  "pinned_source_url": "https://raw.githubusercontent.com/mrdoob/three.js/6eec560494b0492cb72b6120ea2405bf4e4fe9c7/examples/models/gltf/ferrari.glb",
+  "ferrari.glb": {
+    "size_bytes": 1681572,
+    "sha256": "cafe3f48da6797aa9bde75ca768bc5b57db366575fd233e90df186ae988a876e"
+  },
+  "ferrari_uncompressed.glb": {
+    "size_bytes": 16805064,
+    "sha256": "7af93c6284f1ecfa162be97821b3c296ed8a674db59f2eefabd639c0b15ea9e9"
+  },
+  "pinned_bytes_verified": true,
+  "usage": "One source vehicle, four fictional studio paint variants; runtime uses 24 rendered frames per variant.",
+  "render_dimensions": [
+    1200,
+    690
+  ],
+  "runtime_views_per_variant": 24,
+  "render_pipeline": {
+    "engine": "Blender Cycles 4.3.2",
+    "samples": 16,
+    "denoiser": "Intel Open Image Denoise 2.5.1, CPU RT HDR with albedo and normal passes",
+    "display_transform": "AgX - Medium High Contrast",
+    "camera": "Orthographic, fixed scale and elevation, azimuth 220 + 15 * frame degrees",
+    "encoding": "WebP, quality 94, method 6, original alpha preserved",
+    "geometry_note": "Four paint variants of one convertible-shaped source mesh; catalog data is fictional."
+  },
+  "packaged_models": {
+    "aurum.glb": {
+      "size_bytes": 16807668,
+      "sha256": "1ceca0ba02cd0288c9e09de31b7f61822e6dd13acbe4e922612419e5ca483e42"
+    },
+    "rosso.glb": {
+      "size_bytes": 16807672,
+      "sha256": "4ad59ad739a186d98b83c9a0e95960a34908943d31c1e56204f25533613725f5"
+    },
+    "vanta.glb": {
+      "size_bytes": 16807668,
+      "sha256": "a5d94e40274ebf0054a29f1360a97c01bf7abb877a7b52645d0152ee81a25d2d"
+    },
+    "verde.glb": {
+      "size_bytes": 16807668,
+      "sha256": "9cac46547a05309289e905cbe55a989c2d8143ce88731bf85fc4711aaf735b17"
+    }
+  },
+  "portable_renderer_sample": {
+    "status": "passed",
+    "command": "blender --background --factory-startup --python tools/render_cars.py -- --sample --variant rosso --oidn /path/to/oidnDenoise",
+    "output_dimensions": [
+      1200,
+      690
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "byte_equal_rgba_to_batch_sample": true,
+    "note": "Only a one-frame portable-script check. Full 96-frame final batch used the same rendering logic."
+  },
+  "render_framing_qa": {
+    "result": "passed",
+    "opaque_vehicle_pixels_touching_any_border": false,
+    "hero_aspect_ratio": 2.06,
+    "uniform_zoom": 1.1,
+    "minimum_vehicle_margins_source_pixels": {
+      "left": 59.9,
+      "top": 130.66,
+      "right": 55.5,
+      "bottom": 42.66
+    },
+    "shadow_note": "Physical semi-transparent floor shadow can extend to borders and corners; maximum border alpha 188/255, corner alpha 28/255. Opaque car geometry remains inside the visible hero frame."
+  },
+  "runtime_inventory": {
+    "assets/cars/aurum/00.webp": {
+      "size_bytes": 214334,
+      "sha256": "1ca38de993fa8f2051fe434261b892dc098359415b4da3ee3dbe3a668438cb09"
+    },
+    "assets/cars/aurum/01.webp": {
+      "size_bytes": 215890,
+      "sha256": "ea38cc7f8521a9c3bde058bb31e06637c46420bf17135b3c5e6a68e3daccc0de"
+    },
+    "assets/cars/aurum/02.webp": {
+      "size_bytes": 220204,
+      "sha256": "67755d5b65491b82630b0aaac579bc2ddab04aa2e41954300f71e3c1e5834b22"
+    },
+    "assets/cars/aurum/03.webp": {
+      "size_bytes": 224064,
+      "sha256": "4db7364f0a21a158c0654a09ce81ee7df3ac01177d5155ba5905932cd836b220"
+    },
+    "assets/cars/aurum/04.webp": {
+      "size_bytes": 230584,
+      "sha256": "c365be459471bc112f628b7dd4fb0f26cbd96844f3d1f7105664ff8ab8985fd1"
+    },
+    "assets/cars/aurum/05.webp": {
+      "size_bytes": 235620,
+      "sha256": "31506da7bf230b512c6c220e52a3526ed42ffa46ef28c77ee1f22d189bef0d6a"
+    },
+    "assets/cars/aurum/06.webp": {
+      "size_bytes": 237058,
+      "sha256": "194eff3f71cfc650e1f66a5d6ff2e335ff2cd2f73e72c9315f133459bc21d6bd"
+    },
+    "assets/cars/aurum/07.webp": {
+      "size_bytes": 241944,
+      "sha256": "655be5823e043ddc7177786d6f6bf986123f88a6b87b3ff32986a87c433736c7"
+    },
+    "assets/cars/aurum/08.webp": {
+      "size_bytes": 244038,
+      "sha256": "30df6d968bf1633e8e600f143dd883923a6a7c2c95eadaa9653809790af394bd"
+    },
+    "assets/cars/aurum/09.webp": {
+      "size_bytes": 230242,
+      "sha256": "88b32d6260b74dfb13528d47f7dd85c6bfd88cb7bc48affde79425571a08fe4a"
+    },
+    "assets/cars/aurum/10.webp": {
+      "size_bytes": 218160,
+      "sha256": "b1f9cd66d302395afb3df5a8f4b044f488b6a4a284f93c57f306f814b1987053"
+    },
+    "assets/cars/aurum/11.webp": {
+      "size_bytes": 213924,
+      "sha256": "fb7ece3460e03849e7e022eb634dcdecd2d98f650a988d8b5e44e6a16f580e75"
+    },
+    "assets/cars/aurum/12.webp": {
+      "size_bytes": 217852,
+      "sha256": "638c2585d71a030949bccd0c9eaa6db66c734b28c345a6035244915157748862"
+    },
+    "assets/cars/aurum/13.webp": {
+      "size_bytes": 236494,
+      "sha256": "9b0a0e162570043fe8042cb06c4dcb3c318aa78903c2c7f4830793fbf884266a"
+    },
+    "assets/cars/aurum/14.webp": {
+      "size_bytes": 254610,
+      "sha256": "9195701ecfa70667c9bf8d6801dfb1ce2122f1abf91c78ca3aa5c8c27e436f7b"
+    },
+    "assets/cars/aurum/15.webp": {
+      "size_bytes": 260988,
+      "sha256": "a37ef9ad67d6ef1278ef37a6b5acc443c8dd4c3e1effbeaeabb39c22b99e678a"
+    },
+    "assets/cars/aurum/16.webp": {
+      "size_bytes": 261946,
+      "sha256": "8594117f4ae8e9afe3eefbfee3d2334d81cb8abf006539b4953d54d8bc85ef8d"
+    },
+    "assets/cars/aurum/17.webp": {
+      "size_bytes": 258352,
+      "sha256": "53f7606ac1b8cc9f16321c71cd77e092456b2bf78c66ff9e6c0c28c843633ed0"
+    },
+    "assets/cars/aurum/18.webp": {
+      "size_bytes": 259764,
+      "sha256": "795394b823ea85ae35586003b246c3785729811044fdf02239df27513493caad"
+    },
+    "assets/cars/aurum/19.webp": {
+      "size_bytes": 268982,
+      "sha256": "86f55d769ed4d5ec6a7edc331ce483af7edcff135a4828da2447e13b760e51fa"
+    },
+    "assets/cars/aurum/20.webp": {
+      "size_bytes": 277970,
+      "sha256": "837a377e91a010d10661723f52e5c76f8cf8b4e8a8c7c54d819decd366d84cc6"
+    },
+    "assets/cars/aurum/21.webp": {
+      "size_bytes": 264470,
+      "sha256": "aa4d5cc5d2356c7a51890e5427cc05731dd27d031a855f37a7aa20b0fd9de071"
+    },
+    "assets/cars/aurum/22.webp": {
+      "size_bytes": 239290,
+      "sha256": "a26634b714e32eab7e6536fa472bfaa8d1bbab6abf21bcfaa005c00d0aacfc78"
+    },
+    "assets/cars/aurum/23.webp": {
+      "size_bytes": 219050,
+      "sha256": "598b7c010ef1e5494a006ef3e3ddb3e9259074c203e22ae2b1243d0f79231e45"
+    },
+    "assets/cars/rosso/00.webp": {
+      "size_bytes": 212300,
+      "sha256": "e661684c6ca1579c22d689aa96127e50096e0d7b11c61fd2aa1904422fff4ee8"
+    },
+    "assets/cars/rosso/01.webp": {
+      "size_bytes": 215090,
+      "sha256": "603140e38b8516d804190882281360a1d0b8fbbb796ad8c72fa36e84cae32208"
+    },
+    "assets/cars/rosso/02.webp": {
+      "size_bytes": 219726,
+      "sha256": "5187ddfc088badee88dcf00d4a0ee0c50a9e18d6c0524c8d9eebcd3816d36c1b"
+    },
+    "assets/cars/rosso/03.webp": {
+      "size_bytes": 223852,
+      "sha256": "cd0c615dc05032ddb991a8dff7734713b6848e1e6ea27742d4f38f4abc2bd32d"
+    },
+    "assets/cars/rosso/04.webp": {
+      "size_bytes": 228778,
+      "sha256": "4c47b9682d6b134e33f0e15a33bb17e76a246a38ade866220cf2948493aa1d4f"
+    },
+    "assets/cars/rosso/05.webp": {
+      "size_bytes": 234002,
+      "sha256": "62002e2c4ce832e3199ede8358b6b13f52f5cefb56b8169332b3cbc47b28f451"
+    },
+    "assets/cars/rosso/06.webp": {
+      "size_bytes": 235558,
+      "sha256": "06ae22ca4d566649622cb14ab1b034204f21c57b1295df02623f49d0f0a65085"
+    },
+    "assets/cars/rosso/07.webp": {
+      "size_bytes": 240128,
+      "sha256": "d1894f10100b3bccdbebea38a127662b43ab835cab99916fcaabe939ba0269ec"
+    },
+    "assets/cars/rosso/08.webp": {
+      "size_bytes": 240332,
+      "sha256": "04ab543fa5003687d6c6d34991788cbb69e4bc7c73758f655491da5149f24c96"
+    },
+    "assets/cars/rosso/09.webp": {
+      "size_bytes": 228064,
+      "sha256": "0b115c5347210c45b0bed8b945941cce5c2574091ffceda1bcfdc76a6015d077"
+    },
+    "assets/cars/rosso/10.webp": {
+      "size_bytes": 215534,
+      "sha256": "1048f637029281d32993ebfa2d720bc3a9a5edad8d00898f3bf6ccbed4b199ab"
+    },
+    "assets/cars/rosso/11.webp": {
+      "size_bytes": 210304,
+      "sha256": "97723910939c0e52340f75cd221d81cf7117a24998968e4e39d553f3fcabb73d"
+    },
+    "assets/cars/rosso/12.webp": {
+      "size_bytes": 215564,
+      "sha256": "bbe5ebc36ab4df2cad042b88eee1595d94fe3650ddbdd1a3df91baf4abd8895e"
+    },
+    "assets/cars/rosso/13.webp": {
+      "size_bytes": 234894,
+      "sha256": "bd9929a81d2ef76248f20194c003c5d95d72de05c941959a87bade58d5070163"
+    },
+    "assets/cars/rosso/14.webp": {
+      "size_bytes": 253628,
+      "sha256": "4ad1159be9389ff76a2e6d7c1d0f5bdc2258ffd6c177233462db485fb7e968c1"
+    },
+    "assets/cars/rosso/15.webp": {
+      "size_bytes": 261228,
+      "sha256": "3dbadbd337cf7213c11a56ce71b5842c62ef411c65a455fe2af4a35f9520bd7f"
+    },
+    "assets/cars/rosso/16.webp": {
+      "size_bytes": 262118,
+      "sha256": "cb9efc592bc36706a48daf52f4552589f8c4686ad5724406902cd4ab6e2f9b0d"
+    },
+    "assets/cars/rosso/17.webp": {
+      "size_bytes": 257716,
+      "sha256": "1e7d94fb4a889fa58ed6a4df90e3caba1dee176637a54ee0ee9172c9e0317b63"
+    },
+    "assets/cars/rosso/18.webp": {
+      "size_bytes": 259512,
+      "sha256": "a3366b73ed28873559160540a9b008af9b00c83bd175c32da16b18e53ae326cf"
+    },
+    "assets/cars/rosso/19.webp": {
+      "size_bytes": 267336,
+      "sha256": "4a8c9a134006faa757318a69127c86732aa9708a95d7a13c94b7d5c1d45d2b13"
+    },
+    "assets/cars/rosso/20.webp": {
+      "size_bytes": 276356,
+      "sha256": "b0e739fe576b7239f7ae371a549d9f09d2f5038ccbef6da391c6eb318721b048"
+    },
+    "assets/cars/rosso/21.webp": {
+      "size_bytes": 261978,
+      "sha256": "831ec8f0ecfbec572719305ccc7836210f1247ed6cf03800ceebcf7f203a7726"
+    },
+    "assets/cars/rosso/22.webp": {
+      "size_bytes": 236840,
+      "sha256": "d4315f5858ac5568186133599aa123b94de714b09f362bc01aaacbb3438132ad"
+    },
+    "assets/cars/rosso/23.webp": {
+      "size_bytes": 215994,
+      "sha256": "8146696c08b2a942ef92f9f488be2d26483f72b564606ecce87a99ef2166fc97"
+    },
+    "assets/cars/vanta/00.webp": {
+      "size_bytes": 211454,
+      "sha256": "824cc3269d5ac60de3b07cf219735b8ec312f54aeb34890f7af542b5b8fe2a97"
+    },
+    "assets/cars/vanta/01.webp": {
+      "size_bytes": 214010,
+      "sha256": "11587088f120bf8b1033396a488fce20cf1f794035cd44cecf025d47fad3b92e"
+    },
+    "assets/cars/vanta/02.webp": {
+      "size_bytes": 219054,
+      "sha256": "7a58d3133a204e271b80668b5a561ed2e6b4455fb07178c602e4748c9bece360"
+    },
+    "assets/cars/vanta/03.webp": {
+      "size_bytes": 222954,
+      "sha256": "c0d6003a388dce1e2572fa1c627ee4e715948a935e467d585c9fd543cd2c31dd"
+    },
+    "assets/cars/vanta/04.webp": {
+      "size_bytes": 227748,
+      "sha256": "ee12603cc4527a32a12b7768f693dce71ad8340a200c882f989f02ca9c1911e1"
+    },
+    "assets/cars/vanta/05.webp": {
+      "size_bytes": 233390,
+      "sha256": "0c017bbe407ac1f50ad6ee0e93dc552bbebc7ffa719149e9288bf03df6ba7e8e"
+    },
+    "assets/cars/vanta/06.webp": {
+      "size_bytes": 234536,
+      "sha256": "27d6c096985c92e8b32db1de5ef2c0fa5f69b3392e8f59d13bd788e47960f570"
+    },
+    "assets/cars/vanta/07.webp": {
+      "size_bytes": 240032,
+      "sha256": "f9b4d4feed466ee576fcc65f7115651810f03784d7c9e398bc3a8876cbe6cf64"
+    },
+    "assets/cars/vanta/08.webp": {
+      "size_bytes": 241344,
+      "sha256": "f990905ee294cd31bb093d931cc1e4ba5f2df177839b5d1620d2e0b2a3d2cc14"
+    },
+    "assets/cars/vanta/09.webp": {
+      "size_bytes": 229326,
+      "sha256": "c717bb7ba2412dfd127bb9b31ee948639acbbb6ac86a558172c59e58df6c0032"
+    },
+    "assets/cars/vanta/10.webp": {
+      "size_bytes": 216236,
+      "sha256": "7cedf7cd9ab23e27172940c2b789ead2238e96dc0923e99741d496d829de847b"
+    },
+    "assets/cars/vanta/11.webp": {
+      "size_bytes": 210258,
+      "sha256": "54777c3f2c738bde6e23de0e2475a1e7ae1cf34d8e1c73e3c4a0c6d7039ad19a"
+    },
+    "assets/cars/vanta/12.webp": {
+      "size_bytes": 215368,
+      "sha256": "46b0af218b67abce67012850a962b793e4831a0be90530053886ce00672cf3ce"
+    },
+    "assets/cars/vanta/13.webp": {
+      "size_bytes": 235410,
+      "sha256": "6ec3bd138a0688929eead978c227a775ae148d5e3ec41748970952733a67803f"
+    },
+    "assets/cars/vanta/14.webp": {
+      "size_bytes": 253006,
+      "sha256": "cbd4d5c5ba5bed75efac302dde868b880027a5daa8f5ee3e96eea8006232f940"
+    },
+    "assets/cars/vanta/15.webp": {
+      "size_bytes": 260982,
+      "sha256": "b7ac48548c9eec6a356deaeef977c20571b47f97961ba79b3eed988aa43e5c9f"
+    },
+    "assets/cars/vanta/16.webp": {
+      "size_bytes": 261616,
+      "sha256": "9f9d543ac40c3cf33fca258f2060473eb7798c5ea31fe1c08da345a017454c0b"
+    },
+    "assets/cars/vanta/17.webp": {
+      "size_bytes": 257232,
+      "sha256": "4357c628c82ec278466fd7c76581d81c806b1129805f09ea417b6859a4cfb265"
+    },
+    "assets/cars/vanta/18.webp": {
+      "size_bytes": 258150,
+      "sha256": "cd13b0476d1936aec84b56ea9e87caa22848107289436ceafe398e90bd4782a8"
+    },
+    "assets/cars/vanta/19.webp": {
+      "size_bytes": 265816,
+      "sha256": "72a3c46cba07b670d52a79d42fa05571b80e7a8a9f11386c69b1de5adde7def4"
+    },
+    "assets/cars/vanta/20.webp": {
+      "size_bytes": 276264,
+      "sha256": "36d26c5cc482a978a059f4e1f9e6fdbe7a67d16f14ffd1ebd1b5e4f24698b5b0"
+    },
+    "assets/cars/vanta/21.webp": {
+      "size_bytes": 261236,
+      "sha256": "e312ce3c133bf0655878ae2ae46091839a7f1e2fe9c2829021cc6c3ba05bcfb1"
+    },
+    "assets/cars/vanta/22.webp": {
+      "size_bytes": 236238,
+      "sha256": "0cbcabb9be98f9c5379001bbf713057a5a7ef86394876076b5882c2911b7e849"
+    },
+    "assets/cars/vanta/23.webp": {
+      "size_bytes": 215146,
+      "sha256": "399e87ec2c9823f093846393bacc7cc92066ef17479d13a650c352f66f450acd"
+    },
+    "assets/cars/verde/00.webp": {
+      "size_bytes": 210766,
+      "sha256": "2bcfe06756093c271f1d3fc753a9f700b7b93fcbbcba7a9069f680dbeb20a7b8"
+    },
+    "assets/cars/verde/01.webp": {
+      "size_bytes": 213294,
+      "sha256": "4a4f9aa72c48c1fc60b5316668e526928e93ada3b370e42a6521d0d9897e7637"
+    },
+    "assets/cars/verde/02.webp": {
+      "size_bytes": 218424,
+      "sha256": "8f99ce483529b5adc97c10d0692cf4ebc4cbf7c973244e5a084ad75b25357670"
+    },
+    "assets/cars/verde/03.webp": {
+      "size_bytes": 222154,
+      "sha256": "bf0d155836c4d5de7b285bc21c5abd4a170e7a051fd31c5053c4d7bed307a7b8"
+    },
+    "assets/cars/verde/04.webp": {
+      "size_bytes": 226870,
+      "sha256": "bd0c284f009ba8094d4363325b18606b73b2d7d7d6c7c06549a64141a1bc7448"
+    },
+    "assets/cars/verde/05.webp": {
+      "size_bytes": 231988,
+      "sha256": "f7a7b6966f35f475b2b182787d4a5f3ab8646f21baf0eefaa52c25732693a29a"
+    },
+    "assets/cars/verde/06.webp": {
+      "size_bytes": 233498,
+      "sha256": "893c8e92db47bf43b03c86496b72a7f5bd9d5f05c5538c51ed0b4c235264c29a"
+    },
+    "assets/cars/verde/07.webp": {
+      "size_bytes": 238882,
+      "sha256": "3a7baec1f1f758af480a1ae9a29f24d2055a7102c1f3f2d8095bbe437309c0c1"
+    },
+    "assets/cars/verde/08.webp": {
+      "size_bytes": 239850,
+      "sha256": "ed6eaa9fbff32a68bb340623d31e312ef4373a1d9c1c988fa98d56f2ec8cee60"
+    },
+    "assets/cars/verde/09.webp": {
+      "size_bytes": 228230,
+      "sha256": "d135247c26f5a05a63f0d1585624cbf0b72a35d3955dbe81c2fcc06aeccddfb7"
+    },
+    "assets/cars/verde/10.webp": {
+      "size_bytes": 216108,
+      "sha256": "0cc995b95330844b5a65ab166b789eb911c3507016b298048e786fe3e530246d"
+    },
+    "assets/cars/verde/11.webp": {
+      "size_bytes": 209078,
+      "sha256": "fbc71585da205ea49c5939be0907e209d08a61c17dbc8531f3e0508b199a5006"
+    },
+    "assets/cars/verde/12.webp": {
+      "size_bytes": 215886,
+      "sha256": "f5ddf0210373f34610945c529670bf0c4271511f8306bf31aafea1eefe0ae064"
+    },
+    "assets/cars/verde/13.webp": {
+      "size_bytes": 233764,
+      "sha256": "76a2946111dcaccfe1ea0a3b65025443b24bcf56bed2f4d9d7bbf74589ebe489"
+    },
+    "assets/cars/verde/14.webp": {
+      "size_bytes": 251794,
+      "sha256": "d683e4ea22d7705a2bd1ca9dc0b68ec5d274c2c12d23d8659c459c851d82b7d2"
+    },
+    "assets/cars/verde/15.webp": {
+      "size_bytes": 258910,
+      "sha256": "9e21f38aa8d4e6b324185fb491456fb5ce43bc1f36795a453fb31fb76983733a"
+    },
+    "assets/cars/verde/16.webp": {
+      "size_bytes": 259822,
+      "sha256": "c006c798991dab0f817902aefda4aae8f866d0b4e42721101718b531cd6bea1a"
+    },
+    "assets/cars/verde/17.webp": {
+      "size_bytes": 256048,
+      "sha256": "40fb860c4e79b0c9706c77de7be411fa0e21a26142abf615403ae07111dd50aa"
+    },
+    "assets/cars/verde/18.webp": {
+      "size_bytes": 257562,
+      "sha256": "ce87de4da289919d34d4692d2a67dbd3b0ad9e05a5ee534474809556b879f13e"
+    },
+    "assets/cars/verde/19.webp": {
+      "size_bytes": 263976,
+      "sha256": "ecdaf87f3dac9bb81d7a4a90fed358f6e52277a2d8bec3b60e6174736bb8373c"
+    },
+    "assets/cars/verde/20.webp": {
+      "size_bytes": 274942,
+      "sha256": "c3035a60ea99664ff2ca6b563ca64790ba37a00a2d0c9f039194d2b782f8bd77"
+    },
+    "assets/cars/verde/21.webp": {
+      "size_bytes": 259888,
+      "sha256": "978a2a28eda212044c45e1f06154ec2362c5782d9465331de03f02dbec0fe077"
+    },
+    "assets/cars/verde/22.webp": {
+      "size_bytes": 235200,
+      "sha256": "3e1e8d206a011638817bf819689d1a620b8f0e172c2341566e678d6cc9a46c04"
+    },
+    "assets/cars/verde/23.webp": {
+      "size_bytes": 214676,
+      "sha256": "906d6f8f91df93aea41c6a1e40b385864f5ff7480735bf230aa15c0550a3109e"
+    }
+  },
+  "runtime_total_bytes": 22821078
+}

@@ -1,0 +1,10 @@
+CURRENT REVISION 1.1.0+2 — STATIC CHECKS AND LIMITATIONS
+PASS: all 96 WebP images embedded in standalone HTML match packaged asset bytes.
+PASS: all 96 assets decode at 1200 x 690 RGBA (see ASSET_VALIDATION.txt).
+PASS: embedded HTML JavaScript syntax accepted by node --check.
+PASS: no remaining relative car-image URLs in the standalone HTML.
+PASS: bundled portable Blender renderer generated Rosso frame 00 from the bundled GLB; all RGBA pixels match the final batch sample.
+BLOCKED: browser interaction/screenshot tests for this revision. Chromium executable is absent in this environment.
+BLOCKED: flutter analyze, flutter test, and Flutter Android/Web build. Flutter/Dart SDK is absent.
+The HTML file is a design prototype, not a compiled Flutter application.
+The older browser test log is retained separately as PREVIEW_VALIDATION_BASELINE.txt and is not proof of this revision.

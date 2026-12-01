@@ -1,0 +1,6 @@
+PASS 96 native-render PNG frames / 4 paint variants / 24 views each.
+PASS all 1200x690 RGBA; alpha0..255; 96 unique decoded pixel hashes.
+PASS no opaque vehicle pixels on borders or corners. OBSERVED physical floor shadows: maximum corner alpha=28/255; maximum border alpha=188/255. Corners are not all exactly zero alpha.
+PASS opaque vehicle bounds fit hero aspect2.06 after uniform scale1.10; minimum margins L/T/R/B=59.90,130.66,55.50,42.66 source pixels.
+PASS 4 Blender/OIDN variant processes exit0; total elapsed878.0seconds.
+Files and hashes: NATIVE_RENDER_QA.json

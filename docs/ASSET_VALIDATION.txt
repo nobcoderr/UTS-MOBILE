@@ -1,0 +1,6 @@
+PASS rosso: 24 unique transparent WebP views + valid GLB v2 header/metadata
+PASS aurum: 24 unique transparent WebP views + valid GLB v2 header/metadata
+PASS vanta: 24 unique transparent WebP views + valid GLB v2 header/metadata
+PASS verde: 24 unique transparent WebP views + valid GLB v2 header/metadata
+PASS 96 decoded 1200x690 views, 4 material-variant GLBs from one base model, required widgets and Provider references.
+NOTE: Flutter compiler, analyzer, widget tests and mobile build still require Flutter SDK.

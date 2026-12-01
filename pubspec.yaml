@@ -1,0 +1,26 @@
+name: veloce
+description: Katalog konsep mobil sport dengan galeri 360 derajat dari aset 3D, untuk UTS Pemrograman Mobile 2.
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/cars/rosso/
+    - assets/cars/aurum/
+    - assets/cars/vanta/
+    - assets/cars/verde/
